@@ -1,6 +1,6 @@
 Course: CSC102
 Author: Chad Verbus
-Creation Date: September 9, 2025
+Creation Date: September 30, 2025
 
 
 ⚠️ Working Document – This README is a living document that will be updated throughout the semester as new topics, assignments, and resources become available.  
@@ -17,3 +17,5 @@ Creation Date: September 9, 2025
 * 6. Removed the "meme" class and added an id to the html img tag, and added a #memeImage selector class as requested by Assignment 2.1: Using CSS in Webpages.
 * 7. Added footer selector within main.css.
 * 8. Added list tags to both index.html and boards.html as requested by Assignment 2.1: Using CSS in Webpages, to match the general format for the classes example. 
+## 09/30/2025
+* 1. Created init dir setup importing pre-existing assets from Week 1. Updated Readme.
