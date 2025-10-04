@@ -19,3 +19,6 @@ Creation Date: September 30, 2025
 * 8. Added list tags to both index.html and boards.html as requested by Assignment 2.1: Using CSS in Webpages, to match the general format for the classes example. 
 ## 09/30/2025
 * 1. Created init dir setup importing pre-existing assets from Week 1. Updated Readme.
+## 10/03/2025
+* 1. Defined CSS and Javascript to disable the start, stop buttons when pressed and triggering the animation accordingly
+* 2. Updated Readme

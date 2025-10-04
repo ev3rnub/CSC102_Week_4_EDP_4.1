@@ -18,17 +18,26 @@
             <nav>
                 <li><a href="boards.html">   Boards   </a></li>
                 <li><a href="contact.html">   Contact   </a></li>
+                <div id="buttonWrapper">
+                    <!-- start/stop buttons -->
+                    <button id="startBtn" 
+                        onclick="disableStartButton()"
+                        >Start</button>
+                    <button id="stopBtn" 
+                        onclick="disableStopButton()"
+                        >Stop</button>
+                </div>
             </nav>
         </header>
 
-        <!-- Heading 1 -->
+        <!-- page/body title-->
         <h1>Welcome to my CSC102 Homepage</h1>
-        <p>
-            <!-- meme image/image w/alt text for hearing impaired -->
-            <img id=memeImage 
-                src="./meme.png" 
-                alt="an image of a meme showing an ancient mantra"
-            >
-        </p>
+            <!-- meme image w/alt text for hearing impaired -->
+        <img id="memeImage" 
+            src="./meme.png" 
+            alt="an image of a meme showing an ancient mantra from buddism"
+            class="image"
+        >
     </body>
+    <script src="index.js"></script>
 </html>

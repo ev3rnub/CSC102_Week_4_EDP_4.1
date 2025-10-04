@@ -1,36 +1,85 @@
+/* Chad Verbus */
+/* CSC102 */
+/* 10/03/2025 */
 /* Body */
 body {
-    position:relative;               
-    height:100vh;                    
-    margin:0;
     background: black;
-    color: whitesmoke;
+    color: aqua;
 }
 
+
+/* nav  */
 nav{
-    height: 600px; /* height in pixels */
+    display: flex;
+    flex-direction: column;
+    height: 300px; /* height in pixels */
     width: 200px; /* width in pixels */
     float: left; /* nav bar should float to the lect */
     padding: 5px;
-    line-height: 30px;
+    line-height: 50px;
 }
 
-footer{
-    text-align: center;
-    margin-right: 200px;
-}
-
-#memeImage {
-    margin-right: 200px;
-}
-
-li{
-    display:flex; 
-    justify-content:center; 
-    align-items:left;
-    color:aliceblue;
-}
-
+/* center header so nav links and buttons are centered */
 header{
     text-align: center;
+}
+
+/* image */
+.image {
+  display: block;
+  max-width: 200px;a
+}
+
+/* ------- THE CLASS THAT TRIGGERS THE ANIMATION ---------------------- */
+.animate {
+  animation: animImage 4s ease-in-out 0s infinite forwards;
+}
+
+/* optional: a class that *pauses* the animation if you need it */
+.paused {
+  animation-play-state: paused;
+}
+
+
+/* animate the meme image right 1000 pixels, down 700 pixels, right 1000 pixels and up 700 pixels */
+@keyframes animImage {
+    25%{
+        transform: translateX(1000px) translateY(0px);
+    }
+    50%{
+        transform: translateX(1000px) translateY(700px);
+    }
+    75%{
+        transform: translateX(0px) translateY(700px);
+    }
+    100%{
+        transform: translateX(-0px) translateY(0px);
+    }        
+}
+
+/* button wrapper */
+#buttonWrapper{
+    display:block;
+    flex-direction:column;
+    align-items:center;
+    background-color: cadetblue;
+}
+
+
+/* start/stop buttons */
+#startBtn,
+#stopBtn  {
+    position: center;
+    width: 100px;
+    height: fit-content;
+    background-color: blue;
+    color: aqua;
+}
+
+/* nav list links */
+li {
+    justify-content:center; 
+    align-items:left;
+    background-color: darkgray;
+    color: aqua;
 }
